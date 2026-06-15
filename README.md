@@ -1,6 +1,6 @@
 # Machine Learning & Data Analysis Portfolio
 
-MSc Business Analytics graduate (NHH Norwegian School of Economics, 2025) with hands-on experience in Python, machine learning, and data engineering. This repository showcases end-to-end project work — from raw API data to trained, deployable models.
+The hands-on experience in Python, machine learning, and data engineering. This repository showcases end-to-end project work — from raw API data to trained, deployable models.
 
 ---
 
